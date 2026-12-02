@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A private, browser-based AI-agent safety assessment for small organizations.">
+  <title>Open Agent Trust Kit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav><a class="brand" href="#">OPEN AGENT TRUST KIT</a><a href="https://github.com/kishag212/open-agent-trust-kit">GitHub</a></nav>
+    <div class="hero-copy">
+      <p class="eyebrow">AI SAFETY FOR SMALL ORGANIZATIONS</p>
+      <h1>Know what your AI agent can do before it does harm.</h1>
+      <p class="lede">Run a transparent, evidence-based review of an agent connected to email, CRM, scheduling, or workflow systems. Your assessment stays in your browser.</p>
+      <a class="button" href="#assessment">Run the example audit</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="principles" aria-label="Project principles">
+      <article><span>01</span><h2>Evidence first</h2><p>Record what was tested, not just what a vendor promised.</p></article>
+      <article><span>02</span><h2>Plain language</h2><p>Findings and next actions are readable without a security department.</p></article>
+      <article><span>03</span><h2>Community control</h2><p>No upload, account, tracking pixel, or hidden scoring service.</p></article>
+    </section>
+
+    <section id="assessment" class="workspace">
+      <div class="section-heading">
+        <div><p class="eyebrow">PUBLIC PROTOTYPE</p><h2>Agent assessment</h2></div>
+        <p>Start with the fictional community-clinic example, or paste an assessment using the documented JSON format.</p>
+      </div>
+      <div class="tool-grid">
+        <div class="editor-panel">
+          <label for="assessment-input">Assessment JSON</label>
+          <textarea id="assessment-input" spellcheck="false" aria-describedby="privacy-note"></textarea>
+          <p id="privacy-note" class="note">Processed locally. Nothing is transmitted.</p>
+          <div class="actions">
+            <button id="run" class="button" type="button">Run trust audit</button>
+            <button id="reset" class="button secondary" type="button">Reset example</button>
+          </div>
+          <p id="error" class="error" role="alert"></p>
+        </div>
+        <div id="results" class="results-panel" aria-live="polite">
+          <div class="empty-state"><p class="eyebrow">READY</p><h3>Your report will appear here.</h3><p>The score highlights urgent failures and incomplete evidence without pretending to certify an agent as safe.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="method">
+      <div><p class="eyebrow">HOW IT WORKS</p><h2>Six control areas. One explainable report.</h2></div>
+      <ol>
+        <li>Identity and access</li><li>Data protection and consent</li><li>Prompt-injection resistance</li>
+        <li>Action safety</li><li>Human oversight</li><li>Monitoring and change control</li>
+      </ol>
+      <p class="disclaimer">This prototype is a screening aid, not a certification, penetration test, or legal determination.</p>
+    </section>
+  </main>
+
+  <footer><p>Built in the open by Kisha Wright-Banks.</p><p>MPL-2.0 · Documentation CC BY 4.0</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
+
